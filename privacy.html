@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Ol' Crusty</title>
+<meta name="description" content="Privacy Policy for the Ol' Crusty app.">
+<style>
+:root { color-scheme: dark; --bg:#07131f; --panel:#0f202f; --text:#f1f5f9; --muted:#a8b7c6; --gold:#f5c65d; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+header, main, footer { max-width:850px; margin:auto; padding:22px; }
+header { border-bottom:1px solid #243747; }
+header a, footer a { color:var(--gold); text-decoration:none; }
+nav { display:flex; gap:16px; flex-wrap:wrap; margin-top:12px; }
+main { background:var(--panel); margin-top:22px; border-radius:16px; }
+h1,h2,h3 { line-height:1.25; }
+h1 { color:var(--gold); }
+h2 { margin-top:1.7em; }
+p,li { color:#e1e8ef; }
+.notice { padding:14px; border:1px solid #b58b36; border-radius:10px; background:#1d2630; }
+footer { color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<header><strong>Ol' Crusty</strong><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="delete-account.html">Delete account</a></nav></header>
+<main>
+<h1>Ol&#x27; Crusty Privacy Policy — DRAFT FOR REVIEW</h1>
+<p><strong>Last updated:</strong> [INSERT DATE]  </p>
+<p><strong>App:</strong> Ol&#x27; Crusty  </p>
+<p><strong>Developer / data controller:</strong> [INSERT LEGAL NAME OR RESPONSIBLE OPERATOR]  </p>
+<p><strong>Privacy contact:</strong> officialdaddyszn@gmail.com</p>
+<p>This draft is based on a review of the supplied Android project. It must be checked against the live Supabase database, deployed Edge Functions, ad-mediation account settings, and the developer&#x27;s actual business practices before publication.</p>
+<h2>1. Information we handle</h2>
+<p>Depending on how you use Ol&#x27; Crusty, the app and its services may handle:</p>
+<ul>
+<li>**Account information:** email address, authentication/account identifier, and account status used for registration, sign-in, password recovery, and account deletion.</li>
+<li>**Profile and social information:** chosen username/nickname, invitation/referral code, referral relationship, and related profile details.</li>
+<li>**Gameplay and service activity:** farming/session activity, CLAW totals, leaderboard/DP values, tasks, Driftbox activity, referrals, and records used to validate rewards or prevent abuse.</li>
+<li>**Wallet information:** a Solana/USDT receiving address if you choose to submit one. The app&#x27;s current interface states that deposits and withdrawals are not enabled until launch/TGE. Do not submit private keys, seed phrases, or recovery phrases.</li>
+<li>**Technical and advertising information:** the app uses Unity LevelPlay mediation and a Unity Ads adapter for rewarded ads. Advertising partners and SDKs may process device, app, ad interaction, diagnostic, or advertising identifiers and other information according to their own configuration and policies. The exact data collected, consent choices, and partner list must be verified against the live ad setup.</li>
+</ul>
+<h2>2. Why information is used</h2>
+<p>Information may be used to:</p>
+<ul>
+<li>Create, authenticate, maintain, and secure accounts.</li>
+<li>Save profile settings and provide invitations/referrals.</li>
+<li>Operate farming, tasks, Driftbox, and leaderboard features.</li>
+<li>Verify rewarded-ad events and prevent fraudulent or duplicate rewards.</li>
+<li>Save a receiving wallet address when requested.</li>
+<li>Respond to support requests.</li>
+<li>Diagnose errors, maintain the service, enforce the Terms, and protect users and the platform.</li>
+<li>Serve or measure rewarded advertisements, subject to applicable consent and advertising settings.</li>
+</ul>
+<h2>3. Service providers and sharing</h2>
+<p>Ol&#x27; Crusty uses Supabase services for authentication and backend/database functions. The Android project also includes Unity LevelPlay mediation and a Unity Ads adapter.</p>
+<p>Service providers may process information on the developer&#x27;s behalf to provide these functions. Advertising providers may process information under their own terms and privacy notices. The developer must confirm the active providers, settings, international data transfers, and whether any other integrations are used before this policy is published.</p>
+<p>We do not claim that no data is shared with service providers.</p>
+<h2>4. Data retention</h2>
+<p>We retain information for as long as needed to provide the app, operate competition and anti-abuse systems, meet legal obligations, resolve disputes, and enforce our terms.</p>
+<p>When you delete your account, the app sends a request to a backend account-deletion function. The project code indicates that deletion is intended to stop farming, detach referral relationships, retire the invitation code, and free the email for reuse. The precise deletion behavior—including backups, logs, ad-provider records, and any data retained for fraud prevention—must be confirmed and explained here before publication.</p>
+<h2>5. Your choices and rights</h2>
+<p>Depending on your location and applicable law, you may have rights to request access, correction, deletion, restriction, or other handling of personal information.</p>
+<p>You can use the in-app account deletion flow. For privacy requests or questions, contact <strong>officialdaddyszn@gmail.com</strong>.</p>
+<h2>6. Children&#x27;s privacy</h2>
+<p>[CONFIRM THE APP&#x27;S MINIMUM AGE AND WHETHER IT IS DIRECTED TO CHILDREN. INSERT THE FINAL CHILDREN&#x27;S PRIVACY STATEMENT.]</p>
+<h2>7. Security</h2>
+<p>We use service and technical controls intended to protect information. No method of transmission or storage is guaranteed to be completely secure. Users should never share their password, one-time codes, private keys, or recovery phrases.</p>
+<h2>8. International processing</h2>
+<p>Our service providers may process information in countries other than your own. [CONFIRM PROVIDER LOCATIONS, TRANSFER ARRANGEMENTS, AND ANY REQUIRED LOCAL DISCLOSURES.]</p>
+<h2>9. Changes</h2>
+<p>We may update this policy as the app or its data practices change. We will update the date above and provide notice where required.</p>
+<h2>10. Contact</h2>
+<p><strong>Developer / operator:</strong> [INSERT LEGAL NAME OR RESPONSIBLE OPERATOR]  </p>
+<p><strong>Privacy and support email:</strong> officialdaddyszn@gmail.com  </p>
+<p><strong>Public support page:</strong> [INSERT FINAL SUPPORT URL]</p>
+<p>---</p>
+<p><strong>Do not publish this draft until all bracketed items are completed and the live backend and ad settings have been checked.</strong></p>
+</main>
+<footer>Ol' Crusty · Draft pages — complete and verify all marked details before public release.</footer>
+</body>
+</html>
